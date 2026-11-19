@@ -14,3 +14,8 @@ document.querySelectorAll('.pill').forEach(function(b){b.addEventListener('click
  document.querySelectorAll('.pp .card').forEach(function(c){c.hidden=true});
  if(on){h.hidden=false}else{b.setAttribute('aria-pressed','true');document.querySelector('.pp .card[data-k="'+b.dataset.k+'"]').hidden=false;h.hidden=true}})});
 document.querySelectorAll('.thumbs button').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.card'),m=c.querySelector('img.main');m.src=b.querySelector('img').src;m.alt=b.dataset.alt;c.querySelectorAll('.thumbs button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')})})});
+
+var ff=document.getElementById('ff');
+if(ff){var fmsg=function(){var d=new FormData(ff);return 'Fundraiser request - Repurpose Textiles\nOrganization: '+d.get('org')+'\nType: '+d.get('orgtype')+'\nContact: '+d.get('name')+'\nEmail: '+d.get('email')+'\nPhone: '+d.get('phone')+'\nPreferred start: '+d.get('start')+'\nDrive length: '+d.get('length')+'\nLocation: '+d.get('place')+'\nNotes: '+d.get('notes')};
+ document.getElementById('fw').addEventListener('click',function(){if(ff.reportValidity())open('https://wa.me/19723810260?text='+encodeURIComponent(fmsg()))});
+ ff.addEventListener('submit',function(e){e.preventDefault();location.href='mailto:info@YOUR-DOMAIN.com?subject='+encodeURIComponent('Fundraiser request')+'&body='+encodeURIComponent(fmsg())})}

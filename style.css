@@ -70,3 +70,12 @@ footer{background:#24d57a;color:#06281a}footer p,footer b,footer a{color:#06281a
 .gl-btn{background:#0b3d24;color:#fff;border-color:#24d57a}
 
 .thumbs{flex-wrap:wrap}
+
+details.acc{background:#fff;border:1px solid #dde5ee;border-radius:14px;margin:0 0 1rem}
+details.acc summary{cursor:pointer;font:700 1.1rem var(--serif);color:var(--head);padding:1rem 1.2rem;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:48px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary:after{content:"+";font-size:1.5rem;line-height:1}
+details.acc[open] summary:after{content:"\2212"}
+details.acc .gli{margin:0 1.2rem 1.2rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+details.acc .gli li{background:#f0fbf5}
+@media(max-width:1100px){#mt{display:block}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);padding:.5rem 1.25rem 1rem;border-bottom:2px dashed var(--thread)}nav.open{display:block}nav ul{flex-direction:column;gap:0}nav a{display:block;padding:.8rem 0;font-size:1.05rem}}
