@@ -1,3 +1,6 @@
-1) Search all .html files for yellow [bracketed] placeholders and replace with your real details.
-2) Replace YOUR-DOMAIN.com in all files, robots.txt and sitemap.xml with your real domain.
-3) Upload every file in this folder to your host.
+Repurpose Textiles website
+
+1) Unzip this file.
+2) Upload every file and the assets folder (not the zip itself) to your GitHub repository, then commit.
+3) Contact email on the site: Ben@Repurpose-Textiles.com
+4) Website address used in the page data: https://repurpose-textiles.com
